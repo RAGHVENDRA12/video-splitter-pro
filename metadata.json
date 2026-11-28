@@ -1,0 +1,6 @@
+{
+  "name": "Video Splitter",
+  "description": "Local-first Android video utility to split long videos into 60s or custom clips, auto-crop black bars, reframe aspect ratios with blurred fill, remove unwanted intervals, and share MP4 outputs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

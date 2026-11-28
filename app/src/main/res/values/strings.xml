@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">Video Splitter</string>
+
+    <!-- Promo Intro Screen -->
+    <string name="intro_badge">LOCAL-FIRST VIDEO STUDIO</string>
+    <string name="intro_headline">Split long videos into crisp social clips</string>
+    <string name="intro_subtitle">Divide into 60s Status clips, auto-crop black bars, reframe with blurred fill, or remove unwanted sections — 100% on your device.</string>
+    <string name="intro_feature_60s_title">60s Status &amp; Custom Splits</string>
+    <string name="intro_feature_60s_desc">Zero gaps, zero overlaps, final remainder kept intact.</string>
+    <string name="intro_feature_crop_title">Smart Black-Bar Crop &amp; Ratios</string>
+    <string name="intro_feature_crop_desc">Auto-detect letterbox bars and reframe to 9:16, 4:5, 1:1, 4:3, or 16:9.</string>
+    <string name="intro_feature_pro_title">Manual Cuts &amp; Size Target</string>
+    <string name="intro_feature_pro_desc">Remove dead air into one video or enforce strict MB file ceilings.</string>
+    <string name="intro_cta_start">Start Splitting</string>
+    <string name="intro_privacy_note">100% free &amp; private • No sign-in, no paywalls, no uploads</string>
+
+    <!-- Main Editor -->
+    <string name="editor_select_video_title">Select a video to begin</string>
+    <string name="editor_select_video_subtitle">Pick from your gallery or files. Your original video is never modified.</string>
+    <string name="action_pick_gallery">Pick from Gallery</string>
+    <string name="action_browse_files">Browse Files</string>
+    <string name="action_change_video">Change</string>
+    <string name="action_view_exports">Exports</string>
+    <string name="action_split_now">Split Now</string>
+    <string name="action_export_video">Export Video</string>
+
+    <!-- Split Modes -->
+    <string name="mode_60s">60s</string>
+    <string name="mode_custom">Custom</string>
+    <string name="mode_one">One</string>
+    <string name="mode_manual">Manual</string>
+    <string name="mode_size">Size</string>
+
+    <!-- Mode Controls -->
+    <string name="custom_duration_label">Clip duration (seconds)</string>
+    <string name="custom_duration_hint">Enter positive seconds (e.g. 30, 45, 90)</string>
+    <string name="size_limit_label">Max file size per part (MB)</string>
+    <string name="size_strict_label">Strict MB ceiling</string>
+    <string name="size_strict_desc">Verify output size and automatically retry bitrate if exceeded</string>
+    <string name="manual_open_studio">Open Manual Cut Studio</string>
+    <string name="manual_summary_hint">Drop cut markers and toggle unwanted ranges to keep or remove.</string>
+    <string name="one_part_desc">Re-encode the entire video with your selected crop, aspect ratio, and resolution.</string>
+
+    <!-- Crop, Aspect, Resolution & Export Mode -->
+    <string name="section_crop_bars">Crop &amp; Black Bars</string>
+    <string name="action_detect_black_bars">Detect black bars</string>
+    <string name="action_manual_crop">Manual crop</string>
+    <string name="action_reset_crop">Reset</string>
+    <string name="action_apply_crop">Apply Crop</string>
+    <string name="crop_status_scanning">Scanning frames for black bars…</string>
+    <string name="crop_status_none">No black bars detected on sampled frames.</string>
+    <string name="crop_status_detected">Black bars detected and applied — refine in Manual Crop.</string>
+
+    <string name="section_aspect_ratio">Aspect Ratio</string>
+    <string name="blurred_fill_label">Blurred background fill</string>
+    <string name="blurred_fill_desc">Fill empty margins with a softly blurred version of your video</string>
+
+    <string name="section_resolution">Resolution</string>
+    <string name="section_export_mode">Export Mode</string>
+    <string name="export_mode_separate">Separate clips</string>
+    <string name="export_mode_combined">Save as one video</string>
+
+    <!-- Manual Cut Studio -->
+    <string name="manual_studio_title">Manual Cut Studio</string>
+    <string name="action_break_at_marker">Break at marker</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_clear_markers">Clear</string>
+    <string name="segment_keep">Keep</string>
+    <string name="segment_removed">Removed</string>
+    <string name="manual_done">Done</string>
+
+    <!-- Crop Screen -->
+    <string name="crop_screen_title">Crop &amp; Reframe</string>
+    <string name="crop_left">Left</string>
+    <string name="crop_right">Right</string>
+    <string name="crop_top">Top</string>
+    <string name="crop_bottom">Bottom</string>
+
+    <!-- Export Progress & Results -->
+    <string name="export_progress_title">Processing Video</string>
+    <string name="export_cancel">Cancel Export</string>
+    <string name="results_title">Exported Clips</string>
+    <string name="results_empty_title">No exported clips yet</string>
+    <string name="results_empty_desc">Split or export a video from the editor and your MP4 files will appear here ready to preview and share.</string>
+    <string name="action_share">Share</string>
+    <string name="action_share_all">Share All</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="share_chooser_title">Share video via</string>
+
+    <!-- Errors & Validation -->
+    <string name="error_no_video">Please select a local video first.</string>
+    <string name="error_invalid_duration">Enter a clip duration of at least 1 second.</string>
+    <string name="error_invalid_size">Enter a maximum file size of at least 1 MB.</string>
+    <string name="error_no_retained_segments">Keep at least one segment before exporting.</string>
+    <string name="error_low_storage">Not enough free storage space for this export. Free up space or delete old exports.</string>
+    <string name="error_cut_too_close">Move the playhead at least 0.5s away from existing cuts or video edges.</string>
+    <string name="error_video_unreadable">Could not read this video file. Please choose a valid MP4 or MOV video.</string>
+</resources>
